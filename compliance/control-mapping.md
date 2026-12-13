@@ -2,7 +2,9 @@
 
 This document maps platform capabilities to regulatory control requirements.
 
-## PCI-DSS v4.0
+## PCI DSS v4.0.1
+
+v4.0.1 replaced v4.0, which was retired on December 31, 2024. Requirement numbers are unchanged, so the mappings below carry over. The ADRs cite v4.0 because that was current when each decision was made.
 
 | Requirement | Control | Implementation | Evidence Source |
 |-------------|---------|----------------|-----------------|

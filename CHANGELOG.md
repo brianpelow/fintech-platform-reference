@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+### Added
+- CI, with tests that every catalog entry is a valid Backstage entity, every cited ADR exists and is indexed, and component names are unique.
+- A security policy.
+
+### Changed
+- PCI DSS references updated to v4.0.1.
+- `.env` files are ignored by git.
+
 ## [0.1.0] - 2026-04-17
 
 ### Added

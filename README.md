@@ -28,7 +28,7 @@ Covers a payments and FX trading platform under PCI-DSS, SOX ITGC, and FFIEC.
 
 ## Regulatory context
 
-- PCI-DSS v4.0 — payment card data handling
+- PCI DSS v4.0.1 — payment card data handling
 - SOX ITGC — financial reporting system controls
 - FFIEC IT Examination Handbook — information security and resilience
 - ISO 20022 — payment message standards

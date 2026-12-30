@@ -43,4 +43,4 @@ Aligns with FFIEC zero-trust architecture guidance.
 ## References
 
 - NIST SP 800-207 Zero Trust Architecture
-- PCI-DSS v4.0 Requirements 1 and 4
+- PCI DSS v4.0.1 Requirements 1 and 4

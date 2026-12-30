@@ -48,4 +48,4 @@ Supports SOX ITGC controls for financial system change tracking.
 ## References
 
 - Martin Fowler: Event Sourcing pattern
-- PCI-DSS v4.0 Requirement 10.2
+- PCI DSS v4.0.1 Requirement 10.2

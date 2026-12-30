@@ -1,8 +1,9 @@
-﻿# ADR-008: Use LangGraph for agentic incident response
+# ADR-008: Use a multi-agent chain for incident response
 
 **Status**: Accepted
 **Date**: 2026-03-01
 **Authors**: @brianpelow
+**Amended**: 2026-12-30. This record named LangGraph. IncidentPilot never used it: it runs its agents as a plain chain, with severity decided by rules. The text now describes what is built.
 
 ## Context
 
@@ -13,16 +14,16 @@ documented.
 
 ## Decision
 
-Adopt LangGraph-based multi-agent incident response via IncidentPilot.
-Agents autonomously triage severity, retrieve runbooks, page on-call,
-and draft post-mortems. Human engineers retain final authority.
+Adopt multi-agent incident response via IncidentPilot. Agents triage
+severity from rules, look up runbooks, propose who to page and draft
+post-mortems. Human engineers retain final authority.
 
 ## Rationale
 
 - Reduces MTTA from minutes to seconds for alert classification
 - Consistent runbook retrieval regardless of on-call experience level
 - Automated post-mortem drafts improve documentation compliance
-- LangGraph provides deterministic agent orchestration
+- Rule-based severity gives the same answer for the same alert
 
 ## Consequences
 
@@ -33,12 +34,12 @@ Easier:
 
 Harder:
 - AI agent outputs require human review before action
-- Anthropic API dependency for agent intelligence
+- Optional language model dependency for prose
 
 ## Compliance implications
 
-Automated post-mortems provide FFIEC incident documentation evidence.
-Agent audit trails satisfy SOX ITGC change and incident controls.
+Reviewed post-mortems can support FFIEC incident documentation. They
+are inputs to a control, not proof that the control operates.
 
 ## References
 

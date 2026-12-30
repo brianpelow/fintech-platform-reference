@@ -1,4 +1,15 @@
-﻿# Changelog
+# Changelog
+
+## 2026-12-30
+
+### Fixed
+- ADR 008 said incident response runs on LangGraph. It does not; the record is amended.
+
+### Changed
+- PCI DSS references updated to v4.0.1.
+
+### Security
+- GitHub Actions are pinned to commit hashes, and workflows run with read-only tokens unless a job needs more.
 
 ## [Unreleased]
 

@@ -1,4 +1,4 @@
-﻿# fintech-platform-reference
+# fintech-platform-reference
 
 > Reference architecture for a regulated fintech engineering platform.
 

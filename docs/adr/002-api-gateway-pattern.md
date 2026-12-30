@@ -41,5 +41,5 @@ Requirement 8 (authentication management).
 
 ## References
 
-- PCI-DSS v4.0 Requirements 1 and 8
+- PCI DSS v4.0.1 Requirements 1 and 8
 - FFIEC Information Security Booklet: Network Controls

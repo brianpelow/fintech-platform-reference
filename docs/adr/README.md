@@ -13,7 +13,7 @@ This directory contains ADRs for the fintech platform reference architecture.
 | 005 | Implement zero-trust network architecture | Accepted |
 | 006 | Use ISO 20022 for all payment messages | Accepted |
 | 007 | Adopt SLO-based reliability management | Accepted |
-| 008 | Use LangGraph for agentic incident response | Accepted |
+| 008 | Use a multi-agent chain for incident response | Accepted |
 
 ## Template
 
